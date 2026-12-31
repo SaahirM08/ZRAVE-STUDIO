@@ -1,0 +1,47 @@
+:root{--bg:#000;--fg:#efece0;--o:#ff5200;--m:#989489;--l:#2a2825}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 "Helvetica Neue",Arial,sans-serif}
+a{color:inherit}nav,section,footer{padding:24px 6vw}nav{display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+nav img{width:150px}h1{font-size:clamp(3rem,11vw,10rem);line-height:.9;letter-spacing:-.03em;font-stretch:expanded;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,4vw,3rem);margin-bottom:24px}section{border-top:1px solid var(--l);padding-block:64px}
+.hero{min-height:80vh;border:0;display:flex;flex-direction:column;justify-content:center;gap:28px;overflow:hidden}.hero p{max-width:34ch;font-size:1.2rem}
+.beam{height:28px;background:linear-gradient(90deg,var(--o) 45%,transparent);animation:streak 1.4s cubic-bezier(.16,1,.3,1) both;transform-origin:left}
+@keyframes streak{from{transform:scaleX(0)}}
+button,.btn{background:var(--fg);color:#000;border:0;padding:13px 24px;font:inherit;cursor:pointer;text-decoration:none;display:inline-block;transition:background .2s}
+button:hover,.btn:hover{background:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:32px}
+.ph{aspect-ratio:4/5;background:#16140f;width:100%;object-fit:cover;display:grid;place-items:center;color:var(--m)}
+form,.tools{display:grid;gap:12px;max-width:560px;margin-bottom:32px}
+input,select,textarea{font:inherit;background:transparent;color:var(--fg);border:1px solid var(--l);padding:12px;width:100%}option{background:#000}
+article p{color:var(--m)}:focus-visible{outline:2px solid var(--o)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+.zrave-footer{background:#11100e;border-top:1px solid #49433c;color:#f5f2eb;padding:56px 6vw 24px}
+.zrave-footer__inner{display:grid;grid-template-columns:1.05fr 1.8fr .9fr 1.1fr;gap:40px;max-width:1440px;margin:0 auto}
+.zrave-footer__brand img{display:block;width:min(180px,100%);height:auto}
+.zrave-footer__logo-link{display:inline-block}
+.zrave-footer__tagline{margin-top:16px;color:#c5a27e;font-size:.92rem}
+.zrave-footer__intro{border:0;padding:0}
+.zrave-footer__intro h2,.zrave-footer__links h2,.zrave-footer__connect h2{font-size:.78rem;line-height:1.3;letter-spacing:.1em;color:#d2a16d;margin:0 0 16px}
+.zrave-footer__intro p{max-width:48ch;color:#d2d0cb;font-size:.92rem;line-height:1.75}
+.zrave-footer__story{display:inline-block;margin-top:14px;color:#fff;text-decoration:none}
+.zrave-footer__links,.zrave-footer__connect{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:10px;padding:0}
+.zrave-footer__links a,.zrave-footer__connect a{color:#d2d0cb;text-decoration:none;font-size:.9rem;transition:color .18s ease}
+.zrave-footer__links a:hover,.zrave-footer__connect a:hover,.zrave-footer__story:hover{color:#e0a36a}
+.zrave-footer__connect a span{color:#d2a16d}
+.zrave-footer a:focus-visible,.zrave-info-page a:focus-visible{outline:2px solid #e0a36a;outline-offset:4px}
+.zrave-footer__bottom{display:flex;justify-content:space-between;gap:20px;max-width:1440px;margin:42px auto 0;padding-top:18px;border-top:1px solid #393530;color:#9c9891;font-size:.75rem}
+.zrave-info-page{max-width:1000px;margin:0 auto;padding:72px 6vw 88px;border-top:1px solid var(--l)}
+.zrave-info-page__logo{display:block;width:min(190px,65vw);height:auto;margin-bottom:20px}
+.zrave-info-page__eyebrow{color:#c89562;font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px}
+.zrave-info-page h1{font-size:clamp(2.4rem,7vw,5.5rem);line-height:1;text-transform:uppercase;margin-bottom:28px}
+.zrave-info-page h2{font-size:1.4rem;margin:32px 0 8px}
+.zrave-info-page p{max-width:72ch;color:#d2d0cb;margin-bottom:14px}
+.zrave-info-page .zrave-info-page__lead{font-size:1.15rem;line-height:1.8;color:var(--fg);margin-bottom:36px}
+.zrave-info-page__back{display:inline-block;margin-top:30px;color:#e0a36a;text-decoration:none}
+.zrave-info-page--legal h1{margin-bottom:24px}
+.zrave-info-page--legal h2{font-size:1.2rem;margin-top:26px}
+.zrave-info-page--legal a{color:#e0a36a}
+.zrave-info-page__notice{padding:16px;border-left:2px solid #c89562;background:#171512;color:#e0d9ce!important}
+@media(max-width:850px){.zrave-footer__inner{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}}
+@media(max-width:520px){.zrave-footer{padding-top:40px}.zrave-footer__inner{grid-template-columns:1fr;gap:30px}.zrave-footer__bottom{flex-direction:column;gap:4px;margin-top:32px}.zrave-info-page{padding-top:48px;padding-bottom:64px}}
