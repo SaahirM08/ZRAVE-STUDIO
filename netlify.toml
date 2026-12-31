@@ -1,0 +1,26 @@
+# The customer website is a Vite app in a subfolder. These values override
+# the build settings saved in the Netlify UI.
+[build]
+  base = "customer-website"
+  # Install here explicitly: not every deploy installs the packages in this
+  # subfolder first. Vite is a dev dependency, so include those.
+  command = "npm ci --include=dev && npm run build"
+  publish = "dist"
+
+# The Flask backend is not hosted on Netlify. Return a real 404 for its routes
+# so the app-page rewrite below doesn't answer API calls with HTML.
+[[redirects]]
+  from = "/api/*"
+  to = "/404.html"
+  status = 404
+
+[[redirects]]
+  from = "/uploads/*"
+  to = "/404.html"
+  status = 404
+
+# Let React Router handle direct visits to pages such as /products.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
